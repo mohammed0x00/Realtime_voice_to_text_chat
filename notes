@@ -1,0 +1,2 @@
+python f.py --model ./small-model --print-partials --list-devices
+python f.py --model ./small-model --device 6 --samplerate 16000 --print-partials
