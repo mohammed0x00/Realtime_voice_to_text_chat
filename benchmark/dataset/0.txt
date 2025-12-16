@@ -1,0 +1,3 @@
+Before we begin, take a deep breath. This sample tests timing, emphasis, and natural flow in synthesized speech. Notice how commas slow the pace, while periods stop it completely. Can the voice express uncertainty, confidence, and mild excitement? Read large numbers like 1,234,567 and small ones like 0.0008 correctly. Handle email-style text such as test.user+tts@example.com
+ and URLs like https://example.org
+ smoothly. Proper nouns matter: Mohammed, Cairo, Zurich, and Kyoto. Finish with rhythm and clarity—no rushing, no monotone, just clean, human-like speech.
